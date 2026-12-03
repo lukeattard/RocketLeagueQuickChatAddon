@@ -1,0 +1,11 @@
+To Send Special Char you need to enclose them with {}
+
+eg to send ! you need to type {!}
+
+Settings are saved automatically when you exit the edit box in the registry.
+
+Have fun !!!!
+
+Channel optiosn are Chat Team and Party, controls what chat the message is sent to.
+
+Must use the numpad numbers on the keyboard, and have numlock on.
